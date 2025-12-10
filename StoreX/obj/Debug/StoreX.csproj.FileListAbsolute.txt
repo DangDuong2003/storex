@@ -1,0 +1,16 @@
+C:\Code C\StoreX\bin\Debug\StoreX.exe.config
+C:\Code C\StoreX\bin\Debug\StoreX.exe
+C:\Code C\StoreX\bin\Debug\StoreX.pdb
+C:\Code C\StoreX\obj\Debug\StoreX.csproj.AssemblyReference.cache
+C:\Code C\StoreX\obj\Debug\StoreX.LOGIN.resources
+C:\Code C\StoreX\obj\Debug\StoreX.Properties.Resources.resources
+C:\Code C\StoreX\obj\Debug\StoreX.csproj.GenerateResource.cache
+C:\Code C\StoreX\obj\Debug\StoreX.csproj.CoreCompileInputs.cache
+C:\Code C\StoreX\obj\Debug\StoreX.exe
+C:\Code C\StoreX\obj\Debug\StoreX.pdb
+C:\Code C\StoreX\obj\Debug\StoreX.exe.config
+C:\Code C\StoreX\obj\Debug\StoreX.Form2.resources
+C:\Code C\StoreX\obj\Debug\StoreX.Form3.resources
+C:\Code C\StoreX\obj\Debug\StoreX.Form4.resources
+C:\Code C\StoreX\obj\Debug\StoreX.Form5.resources
+C:\Code C\StoreX\obj\Debug\StoreX.Form6.resources
